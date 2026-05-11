@@ -1,0 +1,2 @@
+# Tarea-XI
+Archivo binario
